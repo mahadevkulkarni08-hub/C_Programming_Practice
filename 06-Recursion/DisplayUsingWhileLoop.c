@@ -1,0 +1,20 @@
+#include<stdio.h>
+
+//iteration using for loop
+void Display()
+{
+    int iCnt = 0;
+
+    iCnt = 1;
+    while( iCnt <= 3 )
+    {
+        printf("Jay Ganesh\n");
+        iCnt++;
+    }  
+}
+
+int main()
+{
+    Display();
+    return 0;
+}
